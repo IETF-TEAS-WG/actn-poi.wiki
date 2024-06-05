@@ -1,3 +1,3 @@
-  * [Home](https://github.com/italobusi/test/wiki/Home)
+  * [Home](https://github.com/IETF-TEAS-WG/actn-poi/wiki/Home)
   * [IETF 120]
-    * [June 4, 2024](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/June-4,-2024)
+    * [June 4, 2024](https://github.com/IETF-TEAS-WG/actn-poi/wiki/June-4,-2024)
