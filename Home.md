@@ -13,15 +13,15 @@ The contributors on this draft has weekly informal conference calls every two we
 
 Date | Type | Status | Minutes 
 ---|---|---|---
-2024-09-10 | Bi-weekly | Planned 
-2024-09-24 | Bi-weekly | Planned 
-2024-10-08 | Bi-weekly | Planned 
-2024-10-22 | Bi-weekly | Planned 
+2024-09-10 | Bi-weekly | Confirmed | [September 10, 2024](https://github.com/IETF-TEAS-WG/actn-poi/wiki/minutes-2024-09-10)
+2024-09-24 | Bi-weekly | Planned
+2024-10-08 | Bi-weekly | Planned
+2024-10-22 | Bi-weekly | Planned
 
 ### IETF 120 Preparation
 
 Date | Type | Status | Minutes 
 ---|---|---|---
-2024-06-04 | Bi-weekly | Confirmed | [Minutes: June 4, 2024](https://github.com/IETF-TEAS-WG/actn-poi/wiki/minutes-2024-06-04)
-2024-06-11 | Ad-hoc | Confirmed | [Minutes: June 11, 2024](https://github.com/IETF-TEAS-WG/actn-poi/wiki//minutes-2024-06-11)
-2024-06-18 | Bi-weekly | Confirmed | [Minutes: June 18, 2024](https://github.com/IETF-TEAS-WG/actn-poi/wiki//minutes-2024-06-18)
+2024-06-04 | Bi-weekly | Confirmed | [June 4, 2024](https://github.com/IETF-TEAS-WG/actn-poi/wiki/minutes-2024-06-04)
+2024-06-11 | Ad-hoc | Confirmed | [June 11, 2024](https://github.com/IETF-TEAS-WG/actn-poi/wiki//minutes-2024-06-11)
+2024-06-18 | Bi-weekly | Confirmed | [June 18, 2024](https://github.com/IETF-TEAS-WG/actn-poi/wiki//minutes-2024-06-18)
