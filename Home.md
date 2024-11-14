@@ -4,24 +4,43 @@ Welcome to the Wiki page for the [draft-ietf-teas-actn-poi-applicability](https:
 
 ## Weekly Calls
 
+### IETF 122 Preparation
+
+The contributors on this draft has planned bi-weekly informal conference calls every two weeks at 3:30pm IST (11am CET, 6pm CST, 5am NA EST), from November 19, 2024 till March 11, 2025:
+- [TEAS WG Announcement](https://mailarchive.ietf.org/arch/msg/teas/06vccyfU-utQGH4lx8KxeECmV3U/)
+- [Add to Calendar](https://cisco.webex.com/cisco/j.php?MTID=ma61b3048973e18035589bfde16345170)
+- [Join Meeting](https://cisco.webex.com/cisco/j.php?MTID=mf040e4b223722827bc95e48b81351d4f)
+
+Date | Type | Status/Minutes 
+---|---|---|---
+2024-11-19 | Bi-weekly | Confirmed
+2024-12-03 | Bi-weekly | Planned
+2024-12-17 | Bi-weekly | Planned
+2024-12-31 | Bi-weekly | Planned
+2025-01-14 | Bi-weekly | Planned
+2025-01-28 | Bi-weekly | Planned
+2025-02-11 | Bi-weekly | Planned
+2025-02-25 | Bi-weekly | Planned
+2025-03-11 | Bi-weekly | Planned
+
 ### IETF 121 Preparation
 
-The contributors on this draft has weekly informal conference calls every two weeks at 2:30pm IST (11am CEST, 5pm CST, 5am NA EDT), from September 10, 2024 till October 22, 2024:
+The contributors on this draft have planned bi-weekly informal conference calls every two weeks at 2:30pm IST (11am CEST, 5pm CST, 5am NA EDT), from September 10, 2024 till October 22, 2024:
 - [TEAS WG Announcement](https://mailarchive.ietf.org/arch/msg/teas/fHh7G02RIOAXPHZltCM42VYEJiI/)
 - [Add to Calendar](https://cisco.webex.com/cisco/j.php?MTID=m236ff9bfd0fb7f5a55c5cc7e1381585b)
 - [Join Meeting](https://cisco.webex.com/cisco/j.php?MTID=m8ff60ccd142b8ccf2f56024c58899b39)
 
-Date | Type | Status | Minutes 
+Date | Type | Status/Minutes 
 ---|---|---|---
-2024-09-10 | Bi-weekly | Confirmed | [September 10, 2024](https://github.com/IETF-TEAS-WG/actn-poi/wiki/minutes-2024-09-10)
+2024-09-10 | Bi-weekly | [September 10, 2024](https://github.com/IETF-TEAS-WG/actn-poi/wiki/minutes-2024-09-10)
 2024-09-24 | Bi-weekly | Cancelled
-2024-10-08 | Bi-weekly | Planned
-2024-10-22 | Bi-weekly | Planned
+2024-10-08 | Bi-weekly | Cancelled
+2024-10-22 | Bi-weekly | Cancelled
 
 ### IETF 120 Preparation
 
-Date | Type | Status | Minutes 
+Date | Type | Status | Status/Minutes 
 ---|---|---|---
-2024-06-04 | Bi-weekly | Confirmed | [June 4, 2024](https://github.com/IETF-TEAS-WG/actn-poi/wiki/minutes-2024-06-04)
-2024-06-11 | Ad-hoc | Confirmed | [June 11, 2024](https://github.com/IETF-TEAS-WG/actn-poi/wiki//minutes-2024-06-11)
-2024-06-18 | Bi-weekly | Confirmed | [June 18, 2024](https://github.com/IETF-TEAS-WG/actn-poi/wiki//minutes-2024-06-18)
+2024-06-04 | Bi-weekly | [June 4, 2024](https://github.com/IETF-TEAS-WG/actn-poi/wiki/minutes-2024-06-04)
+2024-06-11 | Ad-hoc | [June 11, 2024](https://github.com/IETF-TEAS-WG/actn-poi/wiki//minutes-2024-06-11)
+2024-06-18 | Bi-weekly | [June 18, 2024](https://github.com/IETF-TEAS-WG/actn-poi/wiki//minutes-2024-06-18)
