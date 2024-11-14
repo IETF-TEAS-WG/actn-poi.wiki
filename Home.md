@@ -39,7 +39,7 @@ Date | Type | Status/Minutes
 
 ### IETF 120 Preparation
 
-Date | Type | Status | Status/Minutes 
+Date | Type | Status/Minutes 
 ---|---|---
 2024-06-04 | Bi-weekly | [June 4, 2024](https://github.com/IETF-TEAS-WG/actn-poi/wiki/minutes-2024-06-04)
 2024-06-11 | Ad-hoc | [June 11, 2024](https://github.com/IETF-TEAS-WG/actn-poi/wiki//minutes-2024-06-11)
