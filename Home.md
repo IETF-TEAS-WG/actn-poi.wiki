@@ -12,7 +12,7 @@ The contributors on this draft has planned bi-weekly informal conference calls e
 - [Join Meeting](https://cisco.webex.com/cisco/j.php?MTID=mf040e4b223722827bc95e48b81351d4f)
 
 Date | Type | Status/Minutes 
----|---|---|---
+---|---|---
 2024-11-19 | Bi-weekly | Confirmed
 2024-12-03 | Bi-weekly | Planned
 2024-12-17 | Bi-weekly | Planned
@@ -31,7 +31,7 @@ The contributors on this draft have planned bi-weekly informal conference calls 
 - [Join Meeting](https://cisco.webex.com/cisco/j.php?MTID=m8ff60ccd142b8ccf2f56024c58899b39)
 
 Date | Type | Status/Minutes 
----|---|---|---
+---|---|---
 2024-09-10 | Bi-weekly | [September 10, 2024](https://github.com/IETF-TEAS-WG/actn-poi/wiki/minutes-2024-09-10)
 2024-09-24 | Bi-weekly | Cancelled
 2024-10-08 | Bi-weekly | Cancelled
@@ -40,7 +40,7 @@ Date | Type | Status/Minutes
 ### IETF 120 Preparation
 
 Date | Type | Status | Status/Minutes 
----|---|---|---
+---|---|---
 2024-06-04 | Bi-weekly | [June 4, 2024](https://github.com/IETF-TEAS-WG/actn-poi/wiki/minutes-2024-06-04)
 2024-06-11 | Ad-hoc | [June 11, 2024](https://github.com/IETF-TEAS-WG/actn-poi/wiki//minutes-2024-06-11)
 2024-06-18 | Bi-weekly | [June 18, 2024](https://github.com/IETF-TEAS-WG/actn-poi/wiki//minutes-2024-06-18)
