@@ -1,5 +1,6 @@
   * [Home](https://github.com/IETF-TEAS-WG/actn-poi/wiki/Home)
   * IETF 122
+    * [November 19, 2024](https://github.com/IETF-TEAS-WG/actn-poi/wiki/minutes-2024-11-19)
   * IETF 121
     * [September 10, 2024](https://github.com/IETF-TEAS-WG/actn-poi/wiki/minutes-2024-09-10)
   * IETF 120

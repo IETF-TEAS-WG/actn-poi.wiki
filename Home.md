@@ -13,9 +13,9 @@ The contributors on this draft has planned bi-weekly informal conference calls e
 
 Date | Type | Status/Minutes 
 ---|---|---
-2024-11-19 | Bi-weekly | Confirmed
-2024-12-03 | Bi-weekly | Planned
-2024-12-17 | Bi-weekly | Planned
+2024-11-19 | Bi-weekly | [November 19, 2024](https://github.com/IETF-TEAS-WG/actn-poi/wiki/minutes-2024-11-19)
+2024-12-03 | Bi-weekly | Confirmed
+2024-12-17 | Bi-weekly | Confirmed
 2024-12-31 | Bi-weekly | Planned
 2025-01-14 | Bi-weekly | Planned
 2025-01-28 | Bi-weekly | Planned
