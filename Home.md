@@ -20,8 +20,8 @@ Date | Type | Status/Minutes
 2025-01-14 | Bi-weekly | Not on the Agenda
 2025-01-28 | Bi-weekly | [January 28, 2025](https://github.com/IETF-TEAS-WG/actn-poi/wiki/minutes-2025-01-28)
 2025-02-11 | Bi-weekly | Not on the Agenda
-2025-02-25 | Bi-weekly | Confirmed
-2025-03-11 | Bi-weekly | Planned
+2025-02-25 | Bi-weekly | [February 25, 2025](https://github.com/IETF-TEAS-WG/actn-poi/wiki/minutes-2025-02-25)
+2025-03-11 | Bi-weekly | Not on the Agenda
 
 ### IETF 121 Preparation
 
