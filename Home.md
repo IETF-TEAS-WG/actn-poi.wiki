@@ -4,6 +4,8 @@ Welcome to the Wiki page for the [draft-ietf-teas-actn-poi-applicability](https:
 
 ## Weekly Calls
 
+No weekly calls have been planned after IETF 122.
+
 ### IETF 122 Preparation
 
 The contributors on this draft has planned bi-weekly informal conference calls every two weeks at 3:30pm IST (11am CET, 6pm CST, 5am NA EST), from November 19, 2024 till March 11, 2025:
