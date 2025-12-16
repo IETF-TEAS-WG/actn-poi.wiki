@@ -8,9 +8,19 @@ No weekly calls have been planned after IETF 122.
 
 ### WG LC
 
+The contributors on this draft has planned bi-weekly informal conference calls every two weeks at 3:30pm IST (11am CET, 6pm CST, 5am NA EST), from December 16, 2025 till February 24, 2026:
+- [TEAS WG Announcement](https://mailarchive.ietf.org/arch/msg/teas/c1HO4Fg4e8KSpPqiDeSjy8LZi20/)
+- [Add to Calendar](https://cisco.webex.com/cisco/j.php?MTID=m2fe825fe6911183553b11d0d66799995)
+- [Join Meeting](https://cisco.webex.com/cisco/j.php?MTID=m4ef0530da536b0b7cbbf4de08d9e4fbc)
+
 Date | Type | Status/Minutes 
 ---|---|---
-2025-12-16 | Ad-hoc | [Join Meeting](https://cisco.webex.com/cisco/j.php?MTID=m4ef0530da536b0b7cbbf4de08d9e4fbc)
+2025-12-16 | Bi-weekly | [December 16, 2025](https://github.com/IETF-TEAS-WG/actn-poi/wiki/minutes-2025-12-16)
+2025-12-30 | Bi-weekly | Cancelled
+2026-01-13 | Bi-weekly | Confirmed
+2026-01-27 | Bi-weekly | To be confirmed
+2026-02-10 | Bi-weekly | To be confirmed
+2026-02-24 | Bi-weekly | To be confirmed
 
 ### IETF 122 Preparation
 
