@@ -15,7 +15,7 @@ Date | Type | Status/Minutes
 ---|---|---
 2025-12-16 | Bi-weekly | [December 16, 2025](https://github.com/IETF-TEAS-WG/actn-poi/wiki/minutes-2025-12-16)
 2025-12-30 | Bi-weekly | Cancelled
-2026-01-13 | Bi-weekly | Confirmed
+2026-01-13 | Bi-weekly | [January 13, 2026](https://github.com/IETF-TEAS-WG/actn-poi/wiki/minutes-2026-01-13)
 2026-01-27 | Bi-weekly | To be confirmed
 2026-02-10 | Bi-weekly | To be confirmed
 2026-02-24 | Bi-weekly | To be confirmed
