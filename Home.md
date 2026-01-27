@@ -18,7 +18,7 @@ Date | Type | Status/Minutes
 2026-01-13 | Bi-weekly | [January 13, 2026](https://github.com/IETF-TEAS-WG/actn-poi/wiki/minutes-2026-01-13)
 2026-01-27 | Bi-weekly | [January 27, 2026](https://github.com/IETF-TEAS-WG/actn-poi/wiki/minutes-2026-01-27)
 2026-02-10 | Bi-weekly | Cancelled
-2026-02-24 | Bi-weekly | Confirmed
+2026-02-24 | Bi-weekly | To be confirmed
 
 ### IETF 122 Preparation
 
