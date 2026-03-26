@@ -2,9 +2,15 @@
 
 Welcome to the Wiki page for the [draft-ietf-teas-actn-poi-applicability](https://datatracker.ietf.org/doc/html/draft-ietf-teas-actn-poi-applicability) Internet-Draft
 
-## Weekly Calls
+## Bi-weekly Calls
 
-### WG LC
+### Post WG LC
+
+The contributors on this draft have no planned bi-weekly call after TEAS WG LC.
+
+Ad-hoc calls will be setup when there are review comments that need discussion.
+
+### IETF 125 Preparation
 
 The contributors on this draft has planned bi-weekly informal conference calls every two weeks at 3:30pm IST (11am CET, 6pm CST, 5am NA EST), from December 16, 2025 till February 24, 2026:
 - [TEAS WG Announcement](https://mailarchive.ietf.org/arch/msg/teas/c1HO4Fg4e8KSpPqiDeSjy8LZi20/)
