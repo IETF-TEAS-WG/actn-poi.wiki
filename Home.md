@@ -8,7 +8,11 @@ Welcome to the Wiki page for the [draft-ietf-teas-actn-poi-applicability](https:
 
 The contributors on this draft have no planned bi-weekly call after TEAS WG LC.
 
-Ad-hoc calls will be setup when there are review comments that need discussion.
+When there are review comments that need discussion, some time from the bi-weekly calls setup for ACTN POI Assurance discussion (see: https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki) can be allocate to discuss these comments, or ad-hoc calls can be setup.
+
+Date | Type | Status/Minutes 
+---|---|---
+2026-05-12 | Bi-weekly | [May 12, 2026](https://github.com/IETF-TEAS-WG/actn-poi/wiki/minutes-2026-05-12)
 
 ### IETF 125 Preparation
 
