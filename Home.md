@@ -10,8 +10,8 @@ Note: the base inventory model has been submitted to TEAS WG LC on November 28, 
 
 Date | Type | Status/Minutes 
 ---|---|---
-2026-06-09 | Bi-weekly | No minutes
 2026-05-12 | Bi-weekly | [May 12, 2026](https://github.com/IETF-TEAS-WG/actn-poi/wiki/minutes-2026-05-12)
+2026-06-09 | Bi-weekly | No minutes
 
 ### IETF 125 Preparation
 
