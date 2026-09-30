@@ -4,9 +4,9 @@ Welcome to the Wiki page for the [draft-ietf-teas-actn-poi-applicability](https:
 
 ## Bi-weekly Calls
 
-Note: the base inventory model has been submitted to TEAS WG LC on November 28, 2025. The scheduled bi-weekly ACTN POI calls (see: https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki) will be used on-demand to address any comments received during the WG LC process. Ad-hoc call may also be setup, if needed.
+Note: the base inventory model has been submitted to IESG on February 2, 2026. The scheduled bi-weekly ACTN POI calls (see: https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki) will be used on-demand to address any comments received during the IESG and IETF LC process. Ad-hoc call may also be setup, if needed.
 
-### Post WG LC
+### IESG Processing
 
 Date | Type | Status/Minutes 
 ---|---|---
