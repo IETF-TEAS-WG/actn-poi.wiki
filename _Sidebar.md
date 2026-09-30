@@ -1,6 +1,7 @@
   * [Home](https://github.com/IETF-TEAS-WG/actn-poi/wiki/Home)
   * IESG
     * [May 12, 2026](https://github.com/IETF-TEAS-WG/actn-poi/wiki/minutes-2026-05-12)
+    * [September 29, 2026](https://github.com/IETF-TEAS-WG/actn-poi/wiki/minutes-2026-09-29)
   * IEFT 125
     * [December 16, 2025](https://github.com/IETF-TEAS-WG/actn-poi/wiki/minutes-2025-12-16)
     * [January 13, 2026](https://github.com/IETF-TEAS-WG/actn-poi/wiki/minutes-2026-01-13)

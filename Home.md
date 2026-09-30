@@ -12,6 +12,7 @@ Date | Type | Status/Minutes
 ---|---|---
 2026-05-12 | Bi-weekly | [May 12, 2026](https://github.com/IETF-TEAS-WG/actn-poi/wiki/minutes-2026-05-12)
 2026-06-09 | Bi-weekly | No minutes
+2029-09-29 | Bi-weekly | [September 29, 2026](https://github.com/IETF-TEAS-WG/actn-poi/wiki/minutes-2026-09-29)
 
 ### IETF 125 Preparation
 
